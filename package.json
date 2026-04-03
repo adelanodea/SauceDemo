@@ -1,0 +1,19 @@
+{
+  "name": "sase",
+  "version": "1.0.0",
+  "description": "This project uses Cypress for end-to-end testing of https://www.saucedemo.com/.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "dotenv": "^17.4.0"
+  },
+  "devDependencies": {
+    "cypress": "^15.13.0"
+  }
+}
